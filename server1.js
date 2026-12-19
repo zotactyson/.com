@@ -9,16 +9,17 @@ const port = 3000;
 app.use(cors());
 app.use(express.json());
 
-// Your OpenRouter API Key
-const OPENROUTER_API_KEY = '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';
-
 // Chat endpoint
 app.post('/api/chat', async (req, res) => {
   try {
     const userMessage = req.body.message;
+    const apiKey = process.env.OPENROUTER_API_KEY;
     
     if (!userMessage) {
       return res.status(400).json({ error: 'Message is required' });
+    }
+    if (!apiKey) {
+      return res.status(503).json({ error: 'Chat service is not configured' });
     }
 
     // Make request to OpenRouter API
@@ -39,9 +40,9 @@ app.post('/api/chat', async (req, res) => {
       },
       {
         headers: {
-          'Authorization': `Bearer ${OPENROUTER_API_KEY}`,
+          'Authorization': `Bearer ${apiKey}`,
           'Content-Type': 'application/json',
-          'HTTP-Referer': 'http://localhost:3000', // Update with your actual URL
+          'HTTP-Referer': 'https://vercel.com',
           'X-Title': 'ZAIS.ai Chatbot'
         }
       }

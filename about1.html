@@ -4,6 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ZOTACTYSON | Cyber Protection & Social Media Growth</title>
+    <meta name="description" content="Learn how Zotactyson supports safer online communities and social media growth with account recovery, moderation, and platform guidance.">
+    <meta property="og:title" content="Zotactyson | Cyber Protection & Social Media Growth">
+    <meta property="og:description" content="Learn about Zotactyson's work in online safety, account recovery, community moderation, and social media growth.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Zotactyson">
+    <meta name="twitter:card" content="summary">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
@@ -720,7 +726,7 @@
         }
 
         .testimonial:before {
-            content: """;
+            content: '"';
             font-size: 5rem;
             color: var(--primary);
             position: absolute;
@@ -1185,6 +1191,235 @@
             }
         }
     </style>
+  <link rel="stylesheet" href="neumorphism.css">
+    <style>
+      html {
+        scroll-padding-top: 6rem;
+      }
+
+      .header-content {
+        min-height: 76px;
+        padding: 0.75rem 1.5rem;
+        gap: 1rem;
+      }
+
+      header nav {
+        margin-left: auto;
+        background: transparent !important;
+        box-shadow: none !important;
+      }
+
+      header nav ul {
+        gap: 0.5rem;
+      }
+
+      header nav a:not(.nav-cta) {
+        padding: 0.6rem 0.8rem;
+        border-radius: 10px;
+        transition: box-shadow 180ms ease, color 180ms ease, transform 180ms ease;
+      }
+
+      header nav a:not(.nav-cta):hover {
+        color: var(--neu-accent-dark) !important;
+        box-shadow: var(--neu-raised-small);
+        transform: translateY(-1px);
+      }
+
+      header nav .nav-cta,
+      header nav .nav-cta:hover {
+        background: var(--gradient) !important;
+        border-radius: 12px;
+        box-shadow: var(--neu-raised-small);
+        color: #fff !important;
+      }
+
+      .hero {
+        margin-bottom: 0 !important;
+        padding: 8.5rem 1.5rem 3rem;
+        background: transparent !important;
+      }
+
+      .hero-content {
+        width: min(100%, 900px);
+        padding: clamp(1.75rem, 4vw, 3rem);
+        border: 0 !important;
+        border-radius: 24px !important;
+        box-shadow: var(--neu-raised) !important;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.2rem, 5vw, 3.2rem);
+        line-height: 1.15;
+        text-shadow: none !important;
+      }
+
+      .hero p {
+        color: var(--neu-muted) !important;
+        font-size: clamp(1rem, 2vw, 1.2rem);
+        opacity: 1;
+        text-shadow: none !important;
+      }
+
+      section {
+        margin-bottom: 0 !important;
+        scroll-margin-top: 6rem;
+      }
+
+      section.container {
+        padding: 4rem 1.5rem;
+        background: transparent !important;
+        border: 0 !important;
+        box-shadow: none !important;
+      }
+
+      .section-header {
+        margin-bottom: 2.5rem;
+      }
+
+      .feature,
+      .platform,
+      .step-content {
+        background: var(--neu-bg) !important;
+        border: 0 !important;
+        border-radius: 18px !important;
+        box-shadow: var(--neu-raised-small) !important;
+      }
+
+      .feature:hover,
+      .platform:hover,
+      .step-content:hover {
+        background: var(--neu-bg) !important;
+        box-shadow: var(--neu-raised) !important;
+        transform: translateY(-2px);
+      }
+
+      .service-card::after {
+        display: none;
+      }
+
+      .service-card:hover {
+        background: var(--neu-bg) !important;
+        color: var(--neu-text) !important;
+        box-shadow: var(--neu-raised) !important;
+        transform: translateY(-2px) !important;
+      }
+
+      .service-card:hover h3,
+      .service-card:hover p {
+        color: var(--neu-text) !important;
+      }
+
+      .service-card:hover .service-icon,
+      .service-card:hover .service-link {
+        color: var(--neu-accent-dark) !important;
+      }
+
+      .cta {
+        border-radius: 22px;
+        box-shadow: none !important;
+      }
+
+      .cta h2,
+      .cta p {
+        color: #fff !important;
+      }
+
+      .cta .btn {
+        background: var(--neu-bg) !important;
+        color: var(--neu-text) !important;
+      }
+
+      .social-link {
+        background: var(--neu-bg) !important;
+        border-radius: 12px;
+        box-shadow: var(--neu-raised-small);
+        color: var(--neu-accent) !important;
+      }
+
+      .social-link:hover {
+        box-shadow: var(--neu-inset);
+        transform: translateY(-1px);
+      }
+
+      @media (max-width: 768px) {
+        .header-content {
+          padding: 0.65rem 1rem;
+        }
+
+        nav,
+        nav.active {
+          left: 1rem;
+          right: 1rem;
+          top: 5.25rem;
+          width: auto;
+          height: auto;
+          max-height: calc(100vh - 6.25rem);
+          overflow-y: auto;
+          padding: 1rem;
+          border-radius: 18px;
+          background: var(--neu-bg) !important;
+          box-shadow: var(--neu-raised) !important;
+        }
+
+        nav.active {
+          display: flex;
+          align-items: stretch;
+          justify-content: flex-start;
+        }
+
+        nav ul {
+          width: 100%;
+          gap: 0.5rem;
+        }
+
+        nav ul li,
+        nav ul a {
+          width: 100%;
+          text-align: center;
+        }
+
+        .mobile-menu-btn {
+          width: 44px;
+          height: 44px;
+          border-radius: 12px;
+          box-shadow: var(--neu-raised-small);
+        }
+
+        .hero {
+          padding: 7rem 1rem 2rem;
+        }
+
+        .hero-content {
+          padding: 1.75rem 1.25rem;
+          border-radius: 18px !important;
+        }
+
+        .hero h1 {
+          font-size: clamp(2rem, 8vw, 2.5rem);
+        }
+
+        section.container {
+          padding: 3rem 1rem;
+        }
+
+        .section-header {
+          margin-bottom: 2rem;
+        }
+
+        .about-content {
+          gap: 2rem;
+        }
+
+        .profile-img {
+          max-width: 480px;
+          margin: 0 auto;
+        }
+
+        .cta {
+          padding: 3rem 1.25rem;
+        }
+      }
+    </style>
 </head>
 <body>
     <!-- Particle Background -->
@@ -1207,7 +1442,7 @@
                     <li><a href="#contact" class="nav-cta">Contact</a></li>
                 </ul>
             </nav>
-            <button class="mobile-menu-btn">
+            <button class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
                 <i class="fas fa-bars"></i>
             </button>
         </div>
@@ -1218,7 +1453,7 @@
         <div class="hero-content">
             <h1>Cyber Protection & Social Media Growth</h1>
             <p>Expert in creating safe online communities and helping individuals grow their social media presence across multiple platforms.</p>
-            <a href="#services" class="btn btn-primary">Explore Services</a>
+            <a href="#services" class="btn btn-primary">Explore services</a>
         </div>
     </section>
 
@@ -1292,7 +1527,7 @@
                 </div>
                 <h3>Community Protection</h3>
                 <p>Running and moderating communities to prevent cyber bullying, harassment, and other harmful activities. Creating safe spaces for positive interactions.</p>
-                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="service-link">Contact us <i class="fas fa-arrow-right"></i></a>
             </div>
             <div class="service-card">
                 <div class="service-icon">
@@ -1300,7 +1535,7 @@
                 </div>
                 <h3>Account Recovery</h3>
                 <p>Helping individuals recover their social media accounts when they've been compromised, hacked, or wrongly suspended.</p>
-                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="service-link">Contact us <i class="fas fa-arrow-right"></i></a>
             </div>
             <div class="service-card">
                 <div class="service-icon">
@@ -1308,7 +1543,7 @@
                 </div>
                 <h3>Content Moderation</h3>
                 <p>Identifying and removing accounts and content that violate platform rules, especially those promoting bullying or harmful behavior.</p>
-                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="service-link">Contact us <i class="fas fa-arrow-right"></i></a>
             </div>
             <div class="service-card">
                 <div class="service-icon">
@@ -1316,7 +1551,7 @@
                 </div>
                 <h3>Social Media Growth</h3>
                 <p>Providing strategies and guidance to help individuals and businesses grow their social media presence organically and effectively.</p>
-                <a href="#" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="service-link">Contact us <i class="fas fa-arrow-right"></i></a>
             </div>
         </div>
     </section>
@@ -1466,7 +1701,7 @@
                     <div class="author-avatar">SJ</div>
                     <div class="author-info">
                         <h4>Sarah Johnson</h4>
-                        <p>Small Business Owner</p>
+                        <p>Small business owner</p>
                     </div>
                 </div>
             </div>
@@ -1500,7 +1735,7 @@
             <div class="cta-content">
                 <h2>Ready to Protect Your Community?</h2>
                 <p>Get in touch today to discuss how I can help create a safer online environment for your community or grow your social media presence.</p>
-                <a href="#contact" class="btn">Contact Me Now</a>
+                <a href="#contact" class="btn">Contact me now</a>
             </div>
         </div>
     </section>
@@ -1512,16 +1747,14 @@
                 <div class="footer-logo">ZOTACTYSON</div>
                 <p>Cyber protection expert and social media growth specialist working across multiple platforms to create safe online communities.</p>
                 <div class="social-links">
-                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
-                    <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                    <a href="https://www.instagram.com/hamed_mehrsa/#" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                    <a href="https://t.me/zotactyson_in" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
                 </div>
             </div>
             <div class="footer-links">
                 <h3>Quick Links</h3>
                 <ul>
-                    <li><a href="#about"><i class="fas fa-chevron-right"></i> About Me</a></li>
+                    <li><a href="#about"><i class="fas fa-chevron-right"></i> About me</a></li>
                     <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
                     <li><a href="#process"><i class="fas fa-chevron-right"></i> Process</a></li>
                     <li><a href="#platforms"><i class="fas fa-chevron-right"></i> Platforms</a></li>
@@ -1531,7 +1764,8 @@
                 <h3>Contact Info</h3>
                 <ul>
                     <li><a href="mailto:contact@zotactyson.com"><i class="fas fa-envelope"></i> contact@zotactyson.com</a></li>
-                    <li><a href="#"><i class="fas fa-hashtag"></i> #zotactyson</a></li>
+                    <li><a href="tel:+237620889390"><i class="fas fa-phone"></i> +237 6 20 88 93 90</a></li>
+                    <li><a href="https://www.instagram.com/hamed_mehrsa/#" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i> @hamed_mehrsa</a></li>
                 </ul>
             </div>
         </div>
@@ -1646,8 +1880,10 @@
         // Mobile menu toggle
         document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
             const nav = document.querySelector('nav');
-            nav.classList.toggle('active');
-            this.innerHTML = nav.classList.contains('active') ? 
+            const isOpen = nav.classList.toggle('active');
+            this.setAttribute('aria-expanded', String(isOpen));
+            this.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+            this.innerHTML = isOpen ?
                 '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
         });
 
@@ -1679,7 +1915,10 @@
                     // Close mobile menu if open
                     if (window.innerWidth <= 768) {
                         document.querySelector('nav').classList.remove('active');
-                        document.querySelector('.mobile-menu-btn').innerHTML = '<i class="fas fa-bars"></i>';
+                        const menuButton = document.querySelector('.mobile-menu-btn');
+                        menuButton.setAttribute('aria-expanded', 'false');
+                        menuButton.setAttribute('aria-label', 'Open menu');
+                        menuButton.innerHTML = '<i class="fas fa-bars"></i>';
                     }
                 }
             });

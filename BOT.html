@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ZAIS.ai Secure Chatbot</title>
+    <meta name="robots" content="noindex,follow">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         * {
@@ -233,6 +234,7 @@
             }
         }
     </style>
+  <link rel="stylesheet" href="neumorphism.css">
 </head>
 <body>
     <div class="chat-container">
@@ -353,7 +355,7 @@
             // This function would be used in a real implementation with a backend
             async function fetchBackendResponse(userMessage) {
                 // This endpoint would be your backend server that securely stores the API key
-                const BACKEND_URL = "http://localhost:3000/api/server1.js"; // Changed from server.js to server1.js
+                const BACKEND_URL = "/api/chat";
 
                 const response = await fetch(BACKEND_URL, {
                     method: "POST",

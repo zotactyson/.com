@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ZAIS.ai Fullscreen Chatbot</title>
+    <meta name="robots" content="noindex,follow">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         * {
@@ -170,6 +171,7 @@
             }
         }
     </style>
+  <link rel="stylesheet" href="neumorphism.css">
 </head>
 <body>
     <div class="chat-window" id="chat-window">
@@ -232,32 +234,18 @@
                 }
             }
             async function fetchOpenRouterResponse(userMessage) {
-                const API_KEY = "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";
-                const API_URL = "https://openrouter.ai/api/v1/chat/completions";
-                const MODEL = "deepseek/deepseek-r1-0528-qwen3-8b:free";
-                const response = await fetch(API_URL, {
+                const response = await fetch("/api/chat", {
                     method: "POST",
                     headers: {
-                        "Authorization": `Bearer ${API_KEY}`,
-                        "HTTP-Referer": window.location.href,
-                        "X-Title": "AI Chatbot",
                         "Content-Type": "application/json"
                     },
-                    body: JSON.stringify({
-                        "model": MODEL,
-                        "messages": [
-                            {
-                                "role": "user",
-                                "content": userMessage
-                            }
-                        ]
-                    })
+                    body: JSON.stringify({ message: userMessage })
                 });
                 if (!response.ok) {
-                    throw new Error(`API error: ${response.status}`);
+                    throw new Error(`Chat API error: ${response.status}`);
                 }
                 const data = await response.json();
-                return data.choices[0].message.content;
+                return data.response;
             }
             function addMessage(text, sender) {
                 const messageElement = document.createElement('div');

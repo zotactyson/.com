@@ -3,7 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Business - Home</title>
+  <title>Zotactyson | Social Media, Digital Tools & Online Safety</title>
+  <meta name="description" content="Explore Zotactyson's digital tools, social media resources, and online safety guidance. Find practical links and contact support for help.">
+  <meta property="og:title" content="Zotactyson | Social Media, Digital Tools & Online Safety">
+  <meta property="og:description" content="Explore digital tools, social media resources, and online safety guidance from Zotactyson.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zotactyson">
+  <meta name="twitter:card" content="summary">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
   
   <style>
@@ -211,25 +217,6 @@
       flex-wrap: wrap;
       justify-content: center;
     }
-    /* NEW: Unit & Weather button colors */
-    .unit-btn {
-      background: linear-gradient(90deg,#00b4db,#0083b0);
-      color: #fff;
-      border: none;
-      box-shadow: 0 6px 20px rgba(0,180,219,0.18);
-      transition: transform .2s ease, box-shadow .2s;
-    }
-    .unit-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(0,180,219,0.25); }
-
-    .weather-btn {
-      background: linear-gradient(90deg,#ff7e5f,#feb47b);
-      color: #fff;
-      border: none;
-      box-shadow: 0 6px 20px rgba(255,126,95,0.18);
-      transition: transform .2s ease, box-shadow .2s;
-    }
-    .weather-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(255,126,95,0.25); }
-
     .hero button {
       padding: 12px 28px;
       border: none;
@@ -248,35 +235,6 @@
       transform: translateY(-3px);
     }
 
-    /* Feedback Button */
-    .feedback-btn {
-      padding: 12px 28px;
-      border: none;
-      background: rgba(110, 72, 170, 0.8);
-      color: #fff;
-      font-size: 1rem;
-      cursor: pointer;
-      transition: 0.3s;
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      box-shadow: 0 4px 15px rgba(110, 72, 170, 0.3);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-    }
-
-    .feedback-btn:hover {
-      background: rgba(157, 80, 187, 0.9);
-      transform: translateY(-3px);
-      box-shadow: 0 6px 20px rgba(110, 72, 170, 0.4);
-    }
-
-    .feedback-btn:active {
-      transform: translateY(0);
-    }
-
     /* Responsive Adjustments */
     @media (max-width: 768px) {
       .hero {
@@ -292,8 +250,7 @@
         gap: 15px;
       }
 
-      .hero button,
-      .feedback-btn {
+      .hero button {
         width: 100%;
         max-width: 300px;
       }
@@ -392,70 +349,6 @@
                   0 0 25px #0ef,
                   0 0 50px #0ef,
                   0 0 100px #0ef;
-    }
-    
-    .neon-button span {
-      position: absolute;
-      display: block;
-    }
-    
-    .neon-button span:nth-child(1) {
-      top: 0;
-      left: -100%;
-      width: 100%;
-      height: 2px;
-      background: linear-gradient(90deg, transparent, #0ef);
-      animation: btn-anim1 2s linear infinite;
-    }
-    
-    @keyframes btn-anim1 {
-      0% { left: -100%; }
-      50%,100% { left: 100%; }
-    }
-    
-    .neon-button span:nth-child(2) {
-      top: -100%;
-      right: 0;
-      width: 2px;
-      height: 100%;
-      background: linear-gradient(180deg, transparent, #0ef);
-      animation: btn-anim2 2s linear infinite;
-      animation-delay: 0.5s;
-    }
-    
-    @keyframes btn-anim2 {
-      0% { top: -100%; }
-      50%,100% { top: 100%; }
-    }
-    
-    .neon-button span:nth-child(3) {
-      bottom: 0;
-      right: -100%;
-      width: 100%;
-      height: 2px;
-      background: linear-gradient(270deg, transparent, #0ef);
-      animation: btn-anim3 2s linear infinite;
-      animation-delay: 1s;
-    }
-    
-    @keyframes btn-anim3 {
-      0% { right: -100%; }
-      50%,100% { right: 100%; }
-    }
-    
-    .neon-button span:nth-child(4) {
-      bottom: -100%;
-      left: 0;
-      width: 2px;
-      height: 100%;
-      background: linear-gradient(360deg, transparent, #0ef);
-      animation: btn-anim4 2s linear infinite;
-      animation-delay: 1.5s;
-    }
-    
-    @keyframes btn-anim4 {
-      0% { bottom: -100%; }
-      50%,100% { bottom: 100%; }
     }
     
     /* Different neon colors */
@@ -892,68 +785,6 @@
       transform: scale(1.07);
     }
 
-    /* Birthday Button Styles */
-    .birthday-popup-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: linear-gradient(135deg, #ff5f5f, #6e48aa);
-      color: #fff;
-      font-size: 1.1rem;
-      padding: 14px 32px;
-      border-radius: 32px;
-      border: none;
-      outline: none;
-      font-weight: 700;
-      box-shadow: 0 6px 24px rgba(255,94,94,0.18), 0 1.5px 8px rgba(255,179,71,0.12);
-      cursor: pointer;
-      transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
-      animation: popBtn 1.2s infinite alternate;
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-    }
-
-    .birthday-popup-btn i {
-      margin-right: 8px;
-      font-size: 1.2em;
-    }
-
-    .birthday-popup-btn:hover {
-      background: linear-gradient(135deg, #6e48aa, #ff5f5f);
-      transform: scale(1.08) rotate(-2deg);
-      box-shadow: 0 12px 32px rgba(255,94,94,0.22);
-    }
-
-    @keyframes popBtn {
-      0% { transform: scale(1); }
-      60% { transform: scale(1.08); }
-      100% { transform: scale(1); }
-    }
-
-    .daily-unc-btn {
-      background: linear-gradient(90deg, rgba(110, 72, 170, 0.8) 60%, rgba(255, 94, 94, 0.8) 100%) !important;
-      color: #fff !important;
-      box-shadow: 0 8px 32px rgba(110,72,170,0.18), 0 2px 12px rgba(255,94,94,0.15);
-      border: 2px solid rgba(102, 72, 170, 0.5);
-    }
-
-    .daily-unc-btn:hover {
-      background: linear-gradient(90deg, rgba(255, 94, 94, 0.9) 60%, rgba(110, 72, 170, 0.9) 100%) !important;
-      color: #fff !important;
-      border-color: rgba(255, 94, 94, 0.7);
-      transform: scale(1.10) rotate(-2deg);
-    }
-
-    .birthday-btn-wrapper {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 1.5rem;
-      flex-wrap: wrap;
-      width: 100%;
-      margin: 2rem auto 0 auto;
-    }
-
     /* Contact Support Styles */
     .cs-container * {
       margin: 0;
@@ -1180,7 +1011,6 @@
       background: rgba(248, 249, 250, 0.1) !important;
       color: #fff !important;
       padding: 40px 20px 20px !important;
-      font-family: Arial, sans-serif !important;
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       border-top: 1px solid rgba(255, 255, 255, 0.1);
@@ -1336,8 +1166,7 @@
         font-size: 0.95rem;
       }
       
-      .hero button,
-      .feedback-btn {
+      .hero button {
         padding: 12px 25px;
         font-size: 0.9rem;
       }
@@ -1610,6 +1439,319 @@
       margin-bottom: 8px;
     }
   </style>
+  <link rel="stylesheet" href="neumorphism.css">
+  <style>
+    a:hover,
+    footer a:hover {
+      color: var(--neu-accent-dark) !important;
+    }
+
+    .navbar-menu > li > a,
+    .navbar-menu .dropdown a {
+      background: var(--neu-bg) !important;
+      border-radius: 10px;
+      box-shadow: var(--neu-raised-small) !important;
+      transition: box-shadow 180ms ease, transform 180ms ease, color 180ms ease;
+    }
+
+    .navbar-menu > li > a:hover,
+    .navbar-menu .dropdown a:hover {
+      box-shadow: var(--neu-raised) !important;
+      color: var(--neu-accent-dark) !important;
+      transform: translateY(-1px);
+    }
+
+    .navbar-menu > li > a:active,
+    .navbar-menu .dropdown a:active {
+      box-shadow: var(--neu-inset) !important;
+      transform: translateY(1px) scale(0.98);
+    }
+
+    .glass-card:hover,
+    .card:hover {
+      box-shadow: var(--neu-raised-small) !important;
+      transform: translateY(-2px) !important;
+    }
+
+    .premium-card:hover {
+      border-color: var(--neu-shadow-dark) !important;
+      box-shadow: var(--neu-raised-small) !important;
+      transform: translateY(-2px) !important;
+    }
+
+    button:hover,
+    input[type="button"]:hover,
+    input[type="reset"]:hover,
+    .btn:hover,
+    .bot-btn:hover,
+    .btn-link:hover,
+    .cs-button:hover,
+    [role="button"]:hover {
+      background: var(--neu-bg) !important;
+      box-shadow: var(--neu-raised) !important;
+      color: var(--neu-text) !important;
+      transform: translateY(-2px) !important;
+    }
+
+    button[type="submit"]:hover,
+    input[type="submit"]:hover,
+    .btn-primary:hover,
+    .primary-button:hover,
+    .submit-btn:hover {
+      background: var(--neu-accent-dark) !important;
+      box-shadow: var(--neu-raised) !important;
+      color: #fff !important;
+      transform: translateY(-2px) !important;
+    }
+
+    .neon-button:hover,
+    .neon-purple:hover,
+    .neon-green:hover,
+    .neon-red:hover,
+    .neon-orange:hover,
+    .neon-yellow:hover,
+    .neon-pink:hover,
+    .neon-white:hover,
+    .neon-gold:hover,
+    .neon-silver:hover,
+    .neon-aqua:hover,
+    .neon-lime:hover {
+      background: var(--neu-bg) !important;
+      box-shadow: var(--neu-raised) !important;
+      color: var(--neu-accent-dark) !important;
+      transform: translateY(-2px) !important;
+    }
+
+    .social-bubble-toggle:hover {
+      animation: pulse 2s infinite !important;
+      background: var(--neu-bg) !important;
+      box-shadow: var(--neu-raised) !important;
+      color: var(--neu-text) !important;
+      transform: translateY(-2px) !important;
+    }
+
+    .social-bubble-item:hover {
+      box-shadow: var(--neu-raised) !important;
+      transform: translateY(-2px) !important;
+    }
+
+    .cs-content {
+      max-width: 900px;
+      border: 1px solid rgba(195, 202, 214, 0.55);
+      border-radius: 22px;
+      box-shadow: var(--neu-raised);
+    }
+
+    .cs-header {
+      background: var(--neu-bg) !important;
+      color: var(--neu-text) !important;
+      padding: 28px 32px;
+      box-shadow: 0 6px 14px rgba(195, 202, 214, 0.55);
+    }
+
+    .cs-header h1 {
+      font-size: clamp(1.7rem, 3vw, 2rem);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    .cs-header p,
+    .cs-footer p {
+      color: var(--neu-muted) !important;
+      opacity: 1;
+    }
+
+    .cs-main {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    }
+
+    .cs-info {
+      background: var(--neu-bg) !important;
+      border-right: 1px solid rgba(195, 202, 214, 0.55);
+      padding: 32px;
+    }
+
+    .cs-info h2 {
+      color: var(--neu-text) !important;
+      font-size: 1.35rem;
+      margin-bottom: 22px;
+    }
+
+    .cs-contact-method {
+      gap: 14px;
+      margin-bottom: 18px;
+      padding: 8px 0;
+    }
+
+    .cs-icon {
+      flex: 0 0 50px;
+      background: var(--neu-bg) !important;
+      box-shadow: var(--neu-raised-small);
+      color: var(--neu-accent) !important;
+    }
+
+    .cs-container .fas {
+      font-family: "Font Awesome 6 Free" !important;
+      font-weight: 900;
+    }
+
+    .cs-contact-details h3 {
+      color: var(--neu-text) !important;
+    }
+
+    .cs-contact-details p {
+      color: var(--neu-muted) !important;
+      line-height: 1.5;
+    }
+
+    .cs-form-container {
+      min-width: 0;
+      padding: 32px;
+    }
+
+    .cs-form-group {
+      margin-bottom: 18px;
+    }
+
+    .cs-label {
+      color: var(--neu-text) !important;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .cs-input,
+    .cs-textarea,
+    .cs-select {
+      background: var(--neu-bg) !important;
+      border: 0 !important;
+      border-radius: 12px;
+      box-shadow: var(--neu-inset) !important;
+      color: var(--neu-text) !important;
+    }
+
+    .cs-input::placeholder,
+    .cs-textarea::placeholder {
+      color: var(--neu-muted) !important;
+      opacity: 0.8;
+    }
+
+    .cs-input:focus,
+    .cs-textarea:focus,
+    .cs-select:focus {
+      background: var(--neu-bg) !important;
+      border-color: transparent !important;
+      box-shadow: var(--neu-inset) !important;
+      outline: 2px solid var(--neu-accent);
+      outline-offset: 2px;
+    }
+
+    .cs-button {
+      background: var(--neu-accent) !important;
+      border-radius: 12px;
+      box-shadow: var(--neu-raised-small) !important;
+      color: #fff !important;
+      min-height: 46px;
+      transition: background 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+    }
+
+    .cs-button:hover {
+      background: var(--neu-accent-dark) !important;
+      box-shadow: var(--neu-raised) !important;
+      transform: translateY(-2px) !important;
+    }
+
+    .cs-footer {
+      background: var(--neu-bg) !important;
+      border-top: 1px solid rgba(195, 202, 214, 0.55);
+      padding: 18px 24px;
+    }
+
+    @media (max-width: 650px) {
+      .cs-content {
+        border-radius: 18px;
+      }
+
+      .cs-header {
+        padding: 24px 20px;
+      }
+
+      .cs-main {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .cs-info,
+      .cs-form-container {
+        min-width: 0;
+        padding: 24px;
+      }
+
+      .cs-info {
+        border-right: 0;
+        border-bottom: 1px solid rgba(195, 202, 214, 0.55);
+      }
+    }
+
+    button,
+    input[type="button"],
+    input[type="submit"],
+    input[type="reset"],
+    .btn,
+    .bot-btn,
+    .btn-link,
+    .cs-button,
+    .premium-btn,
+    .neon-button,
+    [role="button"],
+    .navbar-menu > li > a,
+    .navbar-menu .dropdown a,
+    .social-bubble-toggle,
+    .social-bubble-item {
+      transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease, color 180ms ease;
+    }
+
+    button:active,
+    input[type="button"]:active,
+    input[type="submit"]:active,
+    input[type="reset"]:active,
+    .btn:active,
+    .bot-btn:active,
+    .btn-link:active,
+    .cs-button:active,
+    .premium-btn:active,
+    .neon-button:active,
+    .neon-purple:active,
+    .neon-green:active,
+    .neon-red:active,
+    .neon-orange:active,
+    .neon-yellow:active,
+    .neon-pink:active,
+    .neon-white:active,
+    .neon-gold:active,
+    .neon-silver:active,
+    .neon-aqua:active,
+    .neon-lime:active,
+    [role="button"]:active,
+    .navbar-menu > li > a:active,
+    .navbar-menu .dropdown a:active,
+    .social-bubble-toggle:active,
+    .social-bubble-item:active {
+      box-shadow: var(--neu-inset) !important;
+      transform: translateY(1px) scale(0.98) !important;
+    }
+
+    #particles-js {
+      top: 0;
+      left: 0;
+    }
+
+    .hero,
+    .cards-section,
+    .premium-section {
+      background: transparent !important;
+    }
+  </style>
 </head>
 
 <body>
@@ -1622,31 +1764,17 @@
       <i class="fas fa-bars"></i>
     </button>
     <ul class="navbar-menu" id="navbarMenu">
-      <li><a href="XMLQR.HTML">XML QR (NEW)</a>
-      <li class="has-dropdown"><a href="#">XML 🤪</a>
-        <ul class="dropdown">
-          <li><a href="xml1.html">XML's 1</a></li>
-          <li><a href="xml2.html">XML's 2</a></li>
-          <li><a href="xml3.html">XML's 3</a></li>
-          <li><a href="xml4.html">XML's 4</a></li>
-          <li><a href="xml5.html">XML's 5</a></li>
-          <li><a href="xml6.html">XML's 6</a></li>
-        </ul>
-      </li>
-      <li><a href="projects.html">Banning</a>
       <li><a href="pricing.html">CB methods</a></li>
       <li><a href="about1.html">About</a></li>
-      <li class="has-dropdown"><a href="#">About Us </a>
+      <li class="has-dropdown"><a href="#">About us </a>
         <ul class="dropdown">
-          <li><a href="our-story.html">Our Story</a></li>
+          <li><a href="our-story.html">Our story</a></li>
           <li><a href="team.html">Team</a></li>
-          <li><a href="mission.html">Mission & Vision</a></li>
+          <li><a href="mission.html">Mission & vision</a></li>
         </ul>
       </li>
       <li><a href="blog.html">Blog</a></li>
       <li><a href="contact.html">Contact</a></li>
-      <li><a href="login.html">Login</a></li>
-      <li><a href="signup.html">Sign-up</a></li>
     </ul>
   </nav>
   <br><br>
@@ -1667,117 +1795,64 @@
       <!-- Buttons Container -->
       <div class="hero-buttons">
         <button onclick="document.querySelector('.cards-section').scrollIntoView({behavior: 'smooth'})">
-          Explore More
+          Explore more
         </button>
         
-        <button class="feedback-btn" onclick="window.location.href='feedback.html'">
-          <i class="fas fa-comment-dots"></i> See Feedback
-        </button>
-
-        <!-- NEW: Unit Converter Button -->
-        <button class="unit-btn" onclick="window.location.href='http://zotactyson.github.io/converter/'">
-          Unit Converter
-        </button>
-
-        <!-- NEW: Weather Forecaster Button -->
-        <button class="weather-btn" onclick="window.location.href='https://zotactyson.github.io/weather-forecast/'">
-          Weather Forecaster
-        </button>
       </div>
     </div>
   </section>
-
-  <!-- Giveaway Buttons -->
-  <div class="birthday-btn-wrapper">
-    <button class="birthday-popup-btn daily-unc-btn" onclick="window.location.href='gifts.html'">
-      <i class="fas fa-gift"></i> REGULAR UNC GIVEAWAY
-    </button>
-    <button class="birthday-popup-btn" onclick="window.location.href='how-to-claim.html'">
-      <i class="fas fa-question-circle"></i> HOW TO CLAIM IT ?
-    </button>
-  </div>
 
   <!-- Cards Section -->
   <section class="cards-section">
     <h2>Our Services & Features</h2>
     <div class="cards-container">
       <div class="card glass-card">
-        <h3>PAID SOCIAL SERVICE </h3>
-        <p>Buying Verified Id[custom],likes, Followers, Views and So on Directly From zotactyson </p>
-        <a href="page12.html">
-          <button class="neon-button neon-green">
-            <span></span><span></span><span></span><span></span>
-            Open Now
-          </button>
-        </a>
-      </div>
-      <div class="card glass-card">
-        <h3>BROADCAST ENABLE</h3>
-        <p>Broadcast Enable Method by Zotactyson</p>
-        <a href="page13.html">
-          <button class="neon-button">
-            <span></span><span></span><span></span><span></span>
-            Open Now
-          </button>
-        </a>
-      </div>
-      <div class="card glass-card">
-        <h3>WAITLIST BYPASS</h3>
-        <p>Waitlist Bypass Method by Zotactyson</p>
-        <a href="page14.html">
-          <button class="neon-button neon-red">
-            <span></span><span></span><span></span><span></span>
-            Open Now
-          </button>
-        </a>
-      </div>
-      <div class="card glass-card">
-        <h3>SMM PANELS</h3>
+        <h3>SMM Panels</h3>
         <p>Access some trusted SMM panels </p>
         <a href="page1.html">
           <button class="neon-button neon-orange">
             <span></span><span></span><span></span><span></span>
-            Open Now
+            Open now
           </button>
         </a>
       </div>
       <div class="card glass-card">
-        <h3>FREE FOLLOWER'S</h3>
+        <h3>Free Followers</h3>
         <p>Zotactyson provide you 59 site to add free follower on instagram </p>
         <a href="page2.html">
           <button class="neon-button neon-yellow">
             <span></span><span></span><span></span><span></span>
-            Open Now
+            Open now
           </button>
         </a>
       </div>
       <div class="card glass-card">
-        <h3>GET VIRTUAL NUMBER'S</h3>
+        <h3>Get Virtual Numbers</h3>
         <p>You can get a free virtual number from the following sites</p>
         <a href="page3.html">
           <button class="neon-button neon-purple">
             <span></span><span></span><span></span><span></span>
-            Open Now
+            Open now
           </button>
         </a>
       </div>
       <div class="card glass-card">
-        <h3>SMS VERIFICATION</h3>
+        <h3>SMS Verification</h3>
         <p>Free phone numbers for SMS verification provided by Zotactyson~</p>
         <a href="page4.html">
           <button class="neon-button neon-pink">
             <span></span><span></span><span></span><span></span>
-            Open Now
+            Open now
           </button>
         </a>
       </div>
       <div class="card glass-card">
-        <h3>TELEGRAM BOTS</h3>
+        <h3>Telegram Bots</h3>
         <p>Some Usefull telegram bots are provided by Zotactyson.</p>
         <a href="page5.html">
           <button class="neon-button neon-white">
             <span></span><span></span><span></span><span></span>
-            Open Now
+            Open now
           </button>
         </a>
       </div>
@@ -1787,47 +1862,27 @@
         <a href="page6.html">
           <button class="neon-button neon-gold">
             <span></span><span></span><span></span><span></span>
-            Open Now
-          </button>
-        </a>
-      </div>
-      <div class="card glass-card">
-        <h3>Unc</h3>
-        <p>Here is some UNC of 2k10-2k11 by zotactyson</p>
-        <a href="page7.html">
-          <button class="neon-button neon-silver">
-            <span></span><span></span><span></span><span></span>
-            Open Now
+            Open now
           </button>
         </a>
       </div>
       <div class="card glass-card">
         <h3>Unlimited Gmail</h3>
-        <p>How to Create Unlimited Gmail Accounts Without Phone Number</p>
+        <p>How to create unlimited Gmail accounts without a phone number.</p>
         <a href="page9.html">
           <button class="neon-button neon-aqua">
             <span></span><span></span><span></span><span></span>
-            Open Now
+            Open now
           </button>
         </a>
       </div>
       <div class="card glass-card">
         <h3>Forms</h3>
-        <p>Some Instagram Reporting Forms by zotactyson</p>
+        <p>Some Instagram reporting forms by Zotactyson.</p>
         <a href="page10.html">
           <button class="neon-button neon-lime">
             <span></span><span></span><span></span><span></span>
-            Open Now
-          </button>
-        </a>
-      </div>
-      <div class="card glass-card">
-        <h3>CB PATCH METHOD</h3>
-        <p>CB Patch method by zotactyson & Piyush</p>
-        <a href="page11.html">
-          <button class="neon-button neon-red">
-            <span></span><span></span><span></span><span></span>
-            Open Now
+            Open now
           </button>
         </a>
       </div>
@@ -1848,21 +1903,21 @@
       </div>
       <div class="premium-card glass-card">
         <i class="fas fa-robot" style="color:#ff5f5f; font-size:2rem; margin-bottom:10px;"></i>
-        <h3>Premium Telegram Bots</h3>
-        <p>Get access to paid Telegram bots for automation, analytics, and more.</p>
-        <a href="premium-bots.html"><button class="premium-btn">Explore</button></a>
+        <h3>Telegram Bots</h3>
+        <p>Browse third-party Telegram bot links. Review each bot carefully before using it.</p>
+        <a href="page5.html"><button class="premium-btn">Explore bots</button></a>
       </div>
       <div class="premium-card glass-card">
         <i class="fas fa-shield-alt" style="color:#ff5f5f; font-size:2rem; margin-bottom:10px;"></i>
         <h3>Account Protection Tools</h3>
         <p>Advanced security guides and tools for keeping your accounts safe.</p>
-        <a href="premium-security.html"><button class="premium-btn">View</button></a>
+        <a href="mission.html"><button class="premium-btn">View</button></a>
       </div>
       <div class="premium-card glass-card">
         <i class="fas fa-gem" style="color:#ff5f5f; font-size:2rem; margin-bottom:10px;"></i>
         <h3>Priority Support</h3>
         <p>Get priority customer support and direct help from our experts.</p>
-        <a href="premium-support.html"><button class="premium-btn">Contact</button></a>
+        <a href="contact.html"><button class="premium-btn">Contact</button></a>
       </div>
     </div>
   </section>
@@ -1871,7 +1926,7 @@
   <div class="cs-container">
     <div class="cs-content">
       <div class="cs-header">
-        <h1>Contact Support</h1>
+        <h2>Contact Support</h2>
         <p>We're here to help and answer any questions you might have</p>
       </div>
       
@@ -1918,12 +1973,12 @@
             <input type="hidden" name="_next" value="#">
             
             <div class="cs-form-group">
-              <label for="cs-name" class="cs-label">Your Name</label>
+              <label for="cs-name" class="cs-label">Your name</label>
               <input type="text" id="cs-name" name="name" class="cs-input" placeholder="Enter your name">
             </div>
             
             <div class="cs-form-group">
-              <label for="cs-email" class="cs-label">Your Email <span class="cs-required">*</span></label>
+              <label for="cs-email" class="cs-label">Your email <span class="cs-required">*</span></label>
               <input type="email" id="cs-email" name="email" class="cs-input" required placeholder="Enter your email">
             </div>
             
@@ -1941,7 +1996,7 @@
               <textarea id="cs-message" name="message" class="cs-textarea" required placeholder="Please describe your issue or question in detail"></textarea>
             </div>
             
-            <button type="submit" class="cs-button"><i class="fas fa-paper-plane"></i> Send Message</button>
+            <button type="submit" class="cs-button"><i class="fas fa-paper-plane"></i> Send message</button>
           </form>
           
           <div id="cs-statusMessage" class="cs-status-message"></div>
@@ -1960,17 +2015,17 @@
       <i class="fas fa-comment-dots"></i>
     </div>
     <div class="social-bubbles" id="socialBubbles">
-      <a href="https://wa.me/989173426970" class="social-bubble-item whatsapp" target="_blank">
+      <a href="https://wa.me/237620889390" class="social-bubble-item whatsapp" target="_blank" rel="noopener noreferrer">
         <i class="fab fa-whatsapp"></i>
-        <div class="social-bubble-tooltip">WhatsApp: +989173426970</div>
+        <div class="social-bubble-tooltip">WhatsApp: +237 6 20 88 93 90</div>
       </a>
       <a href="https://t.me/zotactyson_in" class="social-bubble-item telegram" target="_blank">
         <i class="fab fa-telegram"></i>
         <div class="social-bubble-tooltip">Telegram: @zotactyson_in</div>
       </a>
-      <a href="https://instagram.com/zotactys0n" class="social-bubble-item instagram" target="_blank">
+      <a href="https://www.instagram.com/hamed_mehrsa/#" class="social-bubble-item instagram" target="_blank" rel="noopener noreferrer">
         <i class="fab fa-instagram"></i>
-        <div class="social-bubble-tooltip">Instagram: @zotactys0n</div>
+        <div class="social-bubble-tooltip">Instagram: @hamed_mehrsa</div>
       </a>
     </div>
   </div>
@@ -1992,14 +2047,10 @@
           <i class="fas fa-link" style="color:#ff5e5e; margin-right:6px;"></i>Quick Links
         </h4>
         <ul style="list-style: none; padding: 0; line-height: 2;">
-          <li><a href="/about.html" style="color: #333; text-decoration: none;">
-            <i class="fas fa-users" style="color:#ff5e5e; margin-right:5px;"></i>About Us</a></li>
+          <li><a href="about1.html" style="color: #333; text-decoration: none;">
+            <i class="fas fa-users" style="color:#ff5e5e; margin-right:5px;"></i>About us</a></li>
           <li><a href="/contact.html" style="color: #333; text-decoration: none;">
-            <i class="fas fa-envelope" style="color:#ff5e5e; margin-right:5px;"></i>Contact Us</a></li>
-          <li><a href="/login.html" style="color: #333; text-decoration: none;">
-            <i class="fas fa-sign-in-alt" style="color:#ff5e5e; margin-right:5px;"></i>Login</a></li>
-          <li><a href="/signup.html" style="color: #333; text-decoration: none;">
-            <i class="fas fa-user-plus" style="color:#ff5e5e; margin-right:5px;"></i>Sign Up</a></li>
+            <i class="fas fa-envelope" style="color:#ff5e5e; margin-right:5px;"></i>Contact us</a></li>
         </ul>
       </div>
       <div style="flex: 1; min-width: 200px; margin-bottom: 30px;">
@@ -2012,7 +2063,7 @@
         </p>
         <p style="line-height: 1.8;">
           <strong><i class="fas fa-phone" style="color:#ff5e5e; margin-right:5px;"></i>Phone:</strong><br>
-          +98 917 342 6970
+          <a href="tel:+237620889390" style="color: #333; text-decoration: none;">+237 6 20 88 93 90</a>
         </p>
       </div>
       <div style="flex: 1; min-width: 250px; margin-bottom: 30px;">
@@ -2021,7 +2072,7 @@
         </h4>
         <p style="margin-top: 20px;"><strong><i class="fas fa-bell" style="color:#ff5e5e; margin-right:5px;"></i>Stay Updated:</strong></p>
         <form>
-          <input type="email" placeholder="Your Email Address" style="padding: 10px; width: 70%; border: 1px solid #ccc; border-radius: 4px;">
+          <input type="email" placeholder="Your email address" style="padding: 10px; width: 70%; border: 1px solid #ccc; border-radius: 4px;">
           <button type="submit" style="padding: 10px; background-color: #2c3e50; color: white; border: none; border-radius: 4px; margin-top: 10px; cursor: pointer;">
             <i class="fas fa-paper-plane" style="margin-right:5px;"></i>Subscribe
           </button>
@@ -2032,12 +2083,6 @@
       <p>
         <i class="far fa-copyright" style="color:#ff5e5e; margin-right:5px;"></i>
         2025 Zotactyson. All rights reserved.
-      </p>
-      <p style="font-size: 0.85em;">
-        <a href="/privacy-policy" style="color: #666; text-decoration: none; margin: 0 10px;">
-          <i class="fas fa-user-secret" style="color:#ff5e5e; margin-right:5px;"></i>Privacy Policy</a> |
-        <a href="/terms-of-service" style="color: #666; text-decoration: none; margin: 0 10px;">
-          <i class="fas fa-file-contract" style="color:#ff5e5e; margin-right:5px;"></i>Terms of Service</a>
       </p>
     </div>
   </footer>
@@ -2051,72 +2096,97 @@
       particlesJS('particles-js', {
         particles: {
           number: {
-            value: 80,
+            value: 120,
             density: {
               enable: true,
-              value_area: 800
+              value_area: 1000
             }
           },
-          color: { value: "#ffffff" },
+          color: {
+            value: ['#3b82f6', '#8b5cf6', '#f59e0b', '#10b981']
+          },
           shape: {
-            type: "circle",
-            stroke: { width: 0, color: "#000000" }
+            type: ['circle', 'triangle', 'polygon'],
+            stroke: {
+              width: 0,
+              color: '#000000'
+            },
+            polygon: {
+              nb_sides: 6
+            }
           },
           opacity: {
-            value: 0.5,
+            value: 0.7,
             random: true,
             anim: {
               enable: true,
               speed: 1,
-              opacity_min: 0.1,
+              opacity_min: 0.3,
               sync: false
             }
           },
           size: {
-            value: 3,
+            value: 4,
             random: true,
             anim: {
               enable: true,
-              speed: 2,
-              size_min: 0.1,
+              speed: 3,
+              size_min: 1,
               sync: false
             }
           },
           line_linked: {
             enable: true,
-            distance: 150,
-            color: "#ffffff",
-            opacity: 0.4,
-            width: 1
+            distance: 180,
+            color: '#3b82f6',
+            opacity: 0.5,
+            width: 1.5
           },
           move: {
             enable: true,
             speed: 2,
-            direction: "none",
+            direction: 'none',
             random: true,
             straight: false,
-            out_mode: "out",
-            bounce: false,
+            out_mode: 'bounce',
+            bounce: true,
             attract: {
-              enable: false,
+              enable: true,
               rotateX: 600,
               rotateY: 1200
             }
           }
         },
         interactivity: {
-          detect_on: "canvas",
+          detect_on: 'canvas',
           events: {
-            onhover: { enable: true, mode: "grab" },
-            onclick: { enable: true, mode: "push" },
+            onhover: {
+              enable: true,
+              mode: ['grab', 'bubble']
+            },
+            onclick: {
+              enable: true,
+              mode: 'push'
+            },
             resize: true
           },
           modes: {
             grab: {
-              distance: 140,
-              line_linked: { opacity: 1 }
+              distance: 200,
+              line_linked: {
+                opacity: 1
+              }
             },
-            push: { particles_nb: 4 }
+            bubble: {
+              distance: 250,
+              size: 8,
+              duration: 2,
+              opacity: 0.8,
+              speed: 3
+            },
+            push: {
+              particles_nb: 6
+            }
           }
         },
         retina_detect: true
